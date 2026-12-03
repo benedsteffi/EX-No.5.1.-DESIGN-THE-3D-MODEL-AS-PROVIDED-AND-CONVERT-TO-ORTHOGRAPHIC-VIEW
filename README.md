@@ -37,10 +37,11 @@ To create orthographic view of given 3D model
 10. Add circular edges and apply the required Fillet to smooth the edges
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+<img width="610" height="351" alt="Screenshot 2026-11-30 135545" src="https://github.com/user-attachments/assets/efe0fb90-40f4-4a1c-9cbe-bca7e7c80d29" />
+
 
 ## OUTPUT
-<img width="610" height="351" alt="Screenshot 2026-11-30 135545" src="https://github.com/user-attachments/assets/efe0fb90-40f4-4a1c-9cbe-bca7e7c80d29" />
+<img width="833" height="582" alt="Screenshot 2026-12-03 213639" src="https://github.com/user-attachments/assets/2f0b0a5c-df13-48cc-b6cf-cd07c5fad661" />
 
 
 ## RESULT:
